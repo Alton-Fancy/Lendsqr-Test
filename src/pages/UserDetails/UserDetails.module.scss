@@ -1,0 +1,226 @@
+@use '../../styles/variables' as *;
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $navy;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+
+  &:hover { opacity: 0.7; }
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: $navy;
+  }
+}
+
+.actionBtns { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.btnBlacklist {
+  padding: 10px 24px;
+  border: 1px solid $status-blacklisted;
+  border-radius: 5px;
+  background: $white;
+  color: $status-blacklisted;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: background 0.15s;
+
+  &:hover { background: rgba($status-blacklisted, 0.06); }
+}
+
+.btnActivate {
+  padding: 10px 24px;
+  border: 1px solid $teal;
+  border-radius: 5px;
+  background: $white;
+  color: $teal;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: background 0.15s;
+
+  &:hover { background: rgba($teal, 0.06); }
+}
+
+// Profile card
+.profileCard {
+  background: $white;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 28px 40px 0;
+  margin-bottom: 32px;
+
+  @media (max-width: $bp-mobile) { padding: 16px 16px 0; }
+}
+
+.profileTop {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding-bottom: 28px;
+  border-bottom: 1px solid $border;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: $teal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $white;
+  font-size: 32px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.nameBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  h2 { font-size: 22px; font-weight: 700; color: $navy; }
+  span { font-size: 14px; color: $text; }
+}
+
+.tierBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 40px;
+  border-left: 1px solid $border;
+  border-right: 1px solid $border;
+
+  label { font-size: 12px; color: $text; margin-bottom: 8px; }
+}
+
+.stars { display: flex; gap: 4px; }
+.star { color: #E9B200; font-size: 18px; line-height: 1; }
+.starEmpty { color: #E0E0E0; font-size: 18px; line-height: 1; }
+
+.balanceBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .amount { font-size: 22px; font-weight: 700; color: $navy; }
+  .bank   { font-size: 12px; color: $text; }
+}
+
+// Tabs
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-top: 16px;
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+.tab {
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: $text;
+  cursor: pointer;
+  border: none;
+  background: none;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.15s;
+  font-family: inherit;
+
+  &:hover { color: $teal; }
+  &--active { color: $teal; border-bottom-color: $teal; }
+}
+
+// Detail sections
+.section {
+  background: $white;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 32px 40px;
+  margin-bottom: 24px;
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: $navy;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid $border;
+  }
+
+  @media (max-width: $bp-mobile) { padding: 16px; }
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+
+  &--5 { grid-template-columns: repeat(5, 1fr); }
+  &--4 { grid-template-columns: repeat(4, 1fr); }
+  &--3 { grid-template-columns: repeat(3, 1fr); }
+
+  @media (max-width: $bp-tablet) {
+    &--5, &--4, &--3 { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (max-width: $bp-mobile) {
+    &--5, &--4, &--3 { grid-template-columns: repeat(2, 1fr); }
+  }
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #8B8B8B;
+  }
+
+  span {
+    font-size: 14px;
+    font-weight: 500;
+    color: $navy;
+    word-break: break-word;
+  }
+}
+
+.notFound {
+  padding: 60px;
+  text-align: center;
+  color: $text;
+}

@@ -1,0 +1,63 @@
+@use '../../styles/variables' as *;
+
+.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sizeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: $text;
+}
+
+.select {
+  padding: 6px 12px;
+  border: 1px solid $border;
+  border-radius: 4px;
+  font-size: 14px;
+  color: $navy;
+  background: #F3F3F3;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pageBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: $text;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  transition: background 0.1s;
+
+  &:hover:not(:disabled) { background: #f0f0f0; }
+
+  &--active {
+    background: rgba(33, 63, 125, 0.1);
+    color: $navy;
+    font-weight: 700;
+  }
+
+  &--nav { color: $navy; }
+
+  &:disabled { opacity: 0.4; cursor: not-allowed; }
+}

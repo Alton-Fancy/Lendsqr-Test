@@ -1,0 +1,81 @@
+@use '../../styles/variables' as *;
+
+.wrap {
+  background: $white;
+  border: 1px solid $border;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tableScroll { overflow-x: auto; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 700px;
+
+  th {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: $text;
+    border-bottom: 1px solid $border;
+    white-space: nowrap;
+    cursor: pointer;
+    user-select: none;
+
+    &:hover { background: #f5f8fb; }
+  }
+
+  td {
+    padding: 14px 16px;
+    border-bottom: 1px solid $border;
+    color: $navy;
+    font-size: 13px;
+  }
+
+  tr:last-child td { border-bottom: none; }
+
+  tbody tr {
+    cursor: pointer;
+    &:hover td { background: #f9fbfc; }
+  }
+}
+
+.thInner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.badge {
+  padding: 4px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+
+  &--active      { background: $status-active-bg;      color: $status-active; }
+  &--inactive    { background: $status-inactive-bg;    color: $status-inactive; }
+  &--pending     { background: $status-pending-bg;     color: $status-pending; }
+  &--blacklisted { background: $status-blacklisted-bg; color: $status-blacklisted; }
+}
+
+.kebab {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  color: $text;
+  font-size: 18px;
+  border-radius: 4px;
+  line-height: 1;
+
+  &:hover { background: #f0f0f0; }
+}
+
+.relCell { position: relative; }

@@ -1,0 +1,39 @@
+@use '../../styles/variables' as *;
+
+.card {
+  background: $white;
+  border: 1px solid $border;
+  border-radius: 4px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &--pink   { background: #FDE8FF; }
+  &--purple { background: #EFF3FF; }
+  &--orange { background: #FFF5D7; }
+  &--red    { background: #FFE3EB; }
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: $text;
+}
+
+.value {
+  font-size: 24px;
+  font-weight: 700;
+  color: $navy;
+}

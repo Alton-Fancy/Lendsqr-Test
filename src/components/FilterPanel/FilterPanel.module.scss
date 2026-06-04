@@ -1,0 +1,84 @@
+@use '../../styles/variables' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: none;
+
+  &--open { pointer-events: all; }
+}
+
+.panel {
+  position: absolute;
+  background: $white;
+  border: 1px solid $border;
+  border-radius: 4px;
+  box-shadow: 3px 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  min-width: 280px;
+  z-index: 201;
+  pointer-events: all;
+}
+
+.formGroup {
+  margin-bottom: 16px;
+
+  label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: $text;
+    margin-bottom: 6px;
+  }
+
+  input, select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid $border;
+    border-radius: 5px;
+    font-size: 13px;
+    color: $navy;
+    outline: none;
+    background: $white;
+    appearance: auto;
+
+    &:focus { border-color: $teal; }
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.resetBtn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid $navy;
+  border-radius: 5px;
+  background: $white;
+  color: $navy;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.15s;
+
+  &:hover { background: rgba($navy, 0.05); }
+}
+
+.filterBtn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: $teal;
+  color: $white;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.15s;
+
+  &:hover { background: $teal-dark; }
+}
